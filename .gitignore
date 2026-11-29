@@ -35,3 +35,6 @@ runs/**
 
 # Slurm / vLLM job logs
 logs/
+slurm.*.out
+slurm.*.err
+*.zip

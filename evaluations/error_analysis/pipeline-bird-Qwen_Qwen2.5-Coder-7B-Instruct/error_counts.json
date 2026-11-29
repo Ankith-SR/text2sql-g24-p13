@@ -1,0 +1,22 @@
+{
+  "run": "pipeline-bird-Qwen_Qwen2.5-Coder-7B-Instruct",
+  "n_evaluated": 1534,
+  "n_wrong": 915,
+  "counts": {
+    "syntax": 9,
+    "schema_linking": 254,
+    "join": 239,
+    "nested_or_aggregation": 90,
+    "value_grounding": 323,
+    "other": 0
+  },
+  "share": {
+    "syntax": 0.01,
+    "schema_linking": 0.278,
+    "join": 0.261,
+    "nested_or_aggregation": 0.098,
+    "value_grounding": 0.353,
+    "other": 0.0
+  },
+  "by_category_and_difficulty": {}
+}

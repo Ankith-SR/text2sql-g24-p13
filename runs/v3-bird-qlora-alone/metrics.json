@@ -1,0 +1,28 @@
+{
+  "n": 1534,
+  "execution_accuracy": 0.3650586701434159,
+  "validity_rate": 0.7920469361147328,
+  "ex_by_difficulty": {
+    "simple": 0.4572972972972973,
+    "moderate": 0.23275862068965517,
+    "challenging": 0.2
+  },
+  "ves": 0.3718669941192759,
+  "n_by_difficulty": {
+    "simple": 925,
+    "moderate": 464,
+    "challenging": 145
+  },
+  "avg_latency_s": 0.826574716253772,
+  "avg_model_calls": 1.0,
+  "n_errors": 0,
+  "logprob_coverage": 1.0,
+  "decided_by": {
+    "unique": 1050,
+    "all_failed": 319,
+    "all_empty": 165
+  },
+  "repairs_used": {
+    "0": 1534
+  }
+}

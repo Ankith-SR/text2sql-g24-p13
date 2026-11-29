@@ -1,0 +1,38 @@
+{
+  "run": "np-v3-qlora-full",
+  "n_evaluated": 1034,
+  "n_wrong": 233,
+  "counts": {
+    "syntax": 0,
+    "schema_linking": 29,
+    "join": 46,
+    "nested_or_aggregation": 24,
+    "value_grounding": 0,
+    "other": 134
+  },
+  "share": {
+    "syntax": 0.0,
+    "schema_linking": 0.124,
+    "join": 0.197,
+    "nested_or_aggregation": 0.103,
+    "value_grounding": 0.0,
+    "other": 0.575
+  },
+  "by_category_and_difficulty": {
+    "join|easy": 5,
+    "join|extra": 11,
+    "join|hard": 16,
+    "join|medium": 14,
+    "nested_or_aggregation|extra": 5,
+    "nested_or_aggregation|hard": 14,
+    "nested_or_aggregation|medium": 5,
+    "other|easy": 17,
+    "other|extra": 41,
+    "other|hard": 17,
+    "other|medium": 59,
+    "schema_linking|easy": 2,
+    "schema_linking|extra": 14,
+    "schema_linking|hard": 7,
+    "schema_linking|medium": 6
+  }
+}

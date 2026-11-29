@@ -1,0 +1,22 @@
+{
+  "run": "ab-abl-qlora-bird-noprune",
+  "n_evaluated": 1534,
+  "n_wrong": 805,
+  "counts": {
+    "syntax": 4,
+    "schema_linking": 113,
+    "join": 190,
+    "nested_or_aggregation": 86,
+    "value_grounding": 412,
+    "other": 0
+  },
+  "share": {
+    "syntax": 0.005,
+    "schema_linking": 0.14,
+    "join": 0.236,
+    "nested_or_aggregation": 0.107,
+    "value_grounding": 0.512,
+    "other": 0.0
+  },
+  "by_category_and_difficulty": {}
+}

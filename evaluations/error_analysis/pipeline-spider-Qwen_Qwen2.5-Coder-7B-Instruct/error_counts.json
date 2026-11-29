@@ -1,0 +1,39 @@
+{
+  "run": "pipeline-spider-Qwen_Qwen2.5-Coder-7B-Instruct",
+  "n_evaluated": 1034,
+  "n_wrong": 247,
+  "counts": {
+    "syntax": 0,
+    "schema_linking": 26,
+    "join": 61,
+    "nested_or_aggregation": 30,
+    "value_grounding": 0,
+    "other": 130
+  },
+  "share": {
+    "syntax": 0.0,
+    "schema_linking": 0.105,
+    "join": 0.247,
+    "nested_or_aggregation": 0.121,
+    "value_grounding": 0.0,
+    "other": 0.526
+  },
+  "by_category_and_difficulty": {
+    "join|easy": 4,
+    "join|extra": 17,
+    "join|hard": 14,
+    "join|medium": 26,
+    "nested_or_aggregation|easy": 1,
+    "nested_or_aggregation|extra": 14,
+    "nested_or_aggregation|hard": 11,
+    "nested_or_aggregation|medium": 4,
+    "other|easy": 18,
+    "other|extra": 31,
+    "other|hard": 16,
+    "other|medium": 65,
+    "schema_linking|easy": 2,
+    "schema_linking|extra": 10,
+    "schema_linking|hard": 4,
+    "schema_linking|medium": 10
+  }
+}

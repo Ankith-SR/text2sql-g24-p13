@@ -1,0 +1,22 @@
+{
+  "run": "llm-bird-Qwen_Qwen2.5-Coder-7B-Instruct",
+  "n_evaluated": 1534,
+  "n_wrong": 821,
+  "counts": {
+    "syntax": 19,
+    "schema_linking": 227,
+    "join": 162,
+    "nested_or_aggregation": 85,
+    "value_grounding": 328,
+    "other": 0
+  },
+  "share": {
+    "syntax": 0.023,
+    "schema_linking": 0.276,
+    "join": 0.197,
+    "nested_or_aggregation": 0.104,
+    "value_grounding": 0.4,
+    "other": 0.0
+  },
+  "by_category_and_difficulty": {}
+}

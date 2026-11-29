@@ -25,6 +25,15 @@ from text2sql.utils.run_record import write_run_record
 # base vs. QLoRA is compared "on the same prompts" (proposal, Stage 3).
 
 
+def _row(user: str, sql: str) -> dict:
+    """Prompt/completion format: TRL computes loss on the completion (the SQL) only."""
+    return {
+        "prompt": [{"role": "system", "content": SYSTEM},
+                   {"role": "user", "content": user}],
+        "completion": [{"role": "assistant", "content": sql}],
+    }
+
+
 def build_sft_rows(cfg: dict, pilot: int | None, seed: int) -> list[dict]:
     rows = []
     spider_root = Path(cfg["data"]["spider_root"])
@@ -33,11 +42,7 @@ def build_sft_rows(cfg: dict, pilot: int | None, seed: int) -> list[dict]:
         sch = schemas[ex.db_id]
         keep = prune(ex.question, sch) if cfg["data"].get("prune", True) else None
         user = build_prompt(sch.to_prompt(keep), ex.question)
-        rows.append({"messages": [
-            {"role": "system", "content": SYSTEM},
-            {"role": "user", "content": user},
-            {"role": "assistant", "content": ex.gold_sql},
-        ]})
+        rows.append(_row(user, ex.gold_sql))
     if cfg["data"].get("bird_root"):  # phase 2: add BIRD once Spider results are in
         bird_root = Path(cfg["data"]["bird_root"])
         bschemas = load_schemas(bird_root / "train" / "train_tables.json")
@@ -45,11 +50,7 @@ def build_sft_rows(cfg: dict, pilot: int | None, seed: int) -> list[dict]:
             sch = bschemas[ex.db_id]
             keep = prune(ex.question, sch) if cfg["data"].get("prune", True) else None
             user = build_prompt(sch.to_prompt(keep), ex.question, ex.evidence)
-            rows.append({"messages": [
-                {"role": "system", "content": SYSTEM},
-                {"role": "user", "content": user},
-                {"role": "assistant", "content": ex.gold_sql},
-            ]})
+            rows.append(_row(user, ex.gold_sql))
     random.Random(seed).shuffle(rows)
     return rows[:pilot] if pilot else rows
 
@@ -86,6 +87,8 @@ def main() -> None:
         gradient_accumulation_steps=cfg["train"]["grad_accum"],
         learning_rate=cfg["train"]["lr"], num_train_epochs=cfg["train"]["epochs"],
         logging_steps=10, save_strategy="epoch", bf16=True,
+        completion_only_loss=True,   # loss on the SQL only, not the schema/system prompt
+        max_length=2048,             # longest training example is 458 tokens, nothing is cut
         model_init_kwargs={"quantization_config": bnb, "torch_dtype": torch.bfloat16},
     )
     trainer = SFTTrainer(model=cfg["base_model"], args=train_args, train_dataset=ds,

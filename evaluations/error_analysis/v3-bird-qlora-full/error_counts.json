@@ -1,0 +1,22 @@
+{
+  "run": "v3-bird-qlora-full",
+  "n_evaluated": 1534,
+  "n_wrong": 920,
+  "counts": {
+    "syntax": 5,
+    "schema_linking": 220,
+    "join": 226,
+    "nested_or_aggregation": 92,
+    "value_grounding": 377,
+    "other": 0
+  },
+  "share": {
+    "syntax": 0.005,
+    "schema_linking": 0.239,
+    "join": 0.246,
+    "nested_or_aggregation": 0.1,
+    "value_grounding": 0.41,
+    "other": 0.0
+  },
+  "by_category_and_difficulty": {}
+}

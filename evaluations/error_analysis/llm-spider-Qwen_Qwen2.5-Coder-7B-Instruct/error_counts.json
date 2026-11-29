@@ -1,0 +1,38 @@
+{
+  "run": "llm-spider-Qwen_Qwen2.5-Coder-7B-Instruct",
+  "n_evaluated": 1034,
+  "n_wrong": 252,
+  "counts": {
+    "syntax": 0,
+    "schema_linking": 36,
+    "join": 59,
+    "nested_or_aggregation": 33,
+    "value_grounding": 0,
+    "other": 124
+  },
+  "share": {
+    "syntax": 0.0,
+    "schema_linking": 0.143,
+    "join": 0.234,
+    "nested_or_aggregation": 0.131,
+    "value_grounding": 0.0,
+    "other": 0.492
+  },
+  "by_category_and_difficulty": {
+    "join|easy": 5,
+    "join|extra": 12,
+    "join|hard": 12,
+    "join|medium": 30,
+    "nested_or_aggregation|extra": 15,
+    "nested_or_aggregation|hard": 14,
+    "nested_or_aggregation|medium": 4,
+    "other|easy": 18,
+    "other|extra": 27,
+    "other|hard": 14,
+    "other|medium": 65,
+    "schema_linking|easy": 2,
+    "schema_linking|extra": 10,
+    "schema_linking|hard": 8,
+    "schema_linking|medium": 16
+  }
+}

@@ -1,0 +1,11 @@
+# Full pipeline. Ablations (scripts/run_ablations.py) toggle prune / vote / repair and sweep N, R.
+model: qwen2.5-coder:7b   # untuned base; configs/pipeline_qlora.yaml uses the fine-tuned adapter
+backend: ollama
+dataset: spider
+split: dev
+shots: 0
+prune: false
+values: false             # BIRD value retrieval
+n_candidates: 5           # N
+max_repairs: 2            # R
+temperature: 0.7

@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-11-27 18:28:41",
+  "git_sha": "1586d5b",
+  "python": "3.11.18",
+  "machine": "sg018",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "config": {
+    "model": "qlora",
+    "backend": "vllm",
+    "dataset": "spider",
+    "split": "dev",
+    "shots": 0,
+    "prune": true,
+    "values": false,
+    "n_candidates": 10,
+    "max_repairs": 2,
+    "temperature": 0.7,
+    "system": "pipeline",
+    "limit": 1034
+  },
+  "metrics": {
+    "n": 1034,
+    "execution_accuracy": 0.7823984526112185,
+    "validity_rate": 0.9835589941972921,
+    "ex_by_difficulty": {
+      "easy": 0.907258064516129,
+      "medium": 0.8130630630630631,
+      "hard": 0.7219251336898396,
+      "extra": 0.567741935483871
+    },
+    "n_by_difficulty": {
+      "easy": 248,
+      "medium": 444,
+      "hard": 187,
+      "extra": 155
+    },
+    "avg_latency_s": 1.0835009332200445,
+    "avg_model_calls": 2.1943907156673115,
+    "n_errors": 0,
+    "logprob_coverage": 1.0,
+    "decided_by": {
+      "unique": 943,
+      "all_empty": 59,
+      "confidence": 12,
+      "all_failed": 17,
+      "non_empty": 3
+    },
+    "repairs_used": {
+      "0": 932,
+      "1": 3,
+      "2": 99
+    }
+  }
+}
