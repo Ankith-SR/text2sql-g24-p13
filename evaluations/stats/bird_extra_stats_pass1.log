@@ -1,0 +1,82 @@
+runs: UA=ab-abl-base-bird-noprune-alone UR=ab-abl-base-bird-noprune-repair UV= UF=ab-abl-base-bird-noprune UVAL=ab-abl-base-bird-values | QA=ab-abl-qlora-bird-noprune-alone QR=ab-abl-qlora-bird-noprune-repair QV= QF=ab-abl-qlora-bird-noprune QVAL=ab-abl-qlora-bird-values
+SKIP (run missing):  vs ab-abl-base-bird-noprune-alone
+  [ok] ab-abl-base-bird-noprune-repair: recomputed EX 49.28% vs metrics.json 49.28%
+  [ok] ab-abl-base-bird-noprune-alone: recomputed EX 46.81% vs metrics.json 46.81%
+ab-abl-base-bird-noprune-repair vs ab-abl-base-bird-noprune-alone
+  A=ab-abl-base-bird-noprune-repair
+  B=ab-abl-base-bird-noprune-alone
+  EX A 49.3%  B 46.8%   A-B +2.5 pts (95% CI +1.6 to +3.3), n=1534
+  only A right 41, only B right 3, both 715, neither 775
+  exact McNemar p = 0.0000 (significant at 0.05)
+
+ab-abl-base-bird-noprune vs ab-abl-base-bird-noprune-alone
+  A=ab-abl-base-bird-noprune
+  B=ab-abl-base-bird-noprune-alone
+  EX A 49.3%  B 46.8%   A-B +2.5 pts (95% CI +1.4 to +3.6), n=1534
+  only A right 57, only B right 18, both 700, neither 759
+  exact McNemar p = 0.0000 (significant at 0.05)
+
+SKIP (run missing): ab-abl-base-bird-noprune vs 
+ab-abl-base-bird-noprune vs ab-abl-base-bird-noprune-repair
+  A=ab-abl-base-bird-noprune
+  B=ab-abl-base-bird-noprune-repair
+  EX A 49.3%  B 49.3%   A-B +0.1 pts (95% CI -0.9 to +1.0), n=1534
+  only A right 27, only B right 26, both 730, neither 751
+  exact McNemar p = 1.0000 (not significant)
+
+SKIP (run missing):  vs ab-abl-qlora-bird-noprune-alone
+  [ok] ab-abl-qlora-bird-noprune-repair: recomputed EX 45.89% vs metrics.json 45.89%
+  [ok] ab-abl-qlora-bird-noprune-alone: recomputed EX 43.02% vs metrics.json 43.02%
+ab-abl-qlora-bird-noprune-repair vs ab-abl-qlora-bird-noprune-alone
+  A=ab-abl-qlora-bird-noprune-repair
+  B=ab-abl-qlora-bird-noprune-alone
+  EX A 45.9%  B 43.0%   A-B +2.9 pts (95% CI +1.9 to +3.8), n=1534
+  only A right 49, only B right 5, both 655, neither 825
+  exact McNemar p = 0.0000 (significant at 0.05)
+
+ab-abl-qlora-bird-noprune vs ab-abl-qlora-bird-noprune-alone
+  A=ab-abl-qlora-bird-noprune
+  B=ab-abl-qlora-bird-noprune-alone
+  EX A 47.5%  B 43.0%   A-B +4.5 pts (95% CI +3.2 to +5.8), n=1534
+  only A right 89, only B right 20, both 640, neither 785
+  exact McNemar p = 0.0000 (significant at 0.05)
+
+SKIP (run missing): ab-abl-qlora-bird-noprune vs 
+ab-abl-qlora-bird-noprune vs ab-abl-qlora-bird-noprune-repair
+  A=ab-abl-qlora-bird-noprune
+  B=ab-abl-qlora-bird-noprune-repair
+  EX A 47.5%  B 45.9%   A-B +1.6 pts (95% CI +0.4 to +2.8), n=1534
+  only A right 56, only B right 31, both 673, neither 774
+  exact McNemar p = 0.0097 (significant at 0.05)
+
+ab-abl-qlora-bird-noprune-alone vs ab-abl-base-bird-noprune-alone
+  A=ab-abl-qlora-bird-noprune-alone
+  B=ab-abl-base-bird-noprune-alone
+  EX A 43.0%  B 46.8%   A-B -3.8 pts (95% CI -5.6 to -1.9), n=1534
+  only A right 79, only B right 137, both 581, neither 737
+  exact McNemar p = 0.0001 (significant at 0.05)
+
+ab-abl-qlora-bird-noprune-repair vs ab-abl-base-bird-noprune-repair
+  A=ab-abl-qlora-bird-noprune-repair
+  B=ab-abl-base-bird-noprune-repair
+  EX A 45.9%  B 49.3%   A-B -3.4 pts (95% CI -5.2 to -1.5), n=1534
+  only A right 80, only B right 132, both 624, neither 698
+  exact McNemar p = 0.0004 (significant at 0.05)
+
+SKIP (run missing):  vs 
+  [ok] ab-abl-base-bird-values: recomputed EX 34.80% vs metrics.json 34.80%
+ab-abl-base-bird-values vs ab-abl-base-bird-noprune
+  A=ab-abl-base-bird-values
+  B=ab-abl-base-bird-noprune
+  EX A 34.8%  B 39.0%   A-B -4.2 pts (95% CI -7.8 to -0.6), n=500
+  only A right 32, only B right 53, both 142, neither 273
+  exact McNemar p = 0.0295 (significant at 0.05)
+
+run                                                                n  strict    perm     set  check
+ab-abl-base-bird-noprune-alone                                  1534   46.8%   46.9%   51.1%  ok
+ab-abl-base-bird-noprune-repair                                 1534   49.3%   49.4%   53.8%  ok
+ab-abl-qlora-bird-noprune-alone                                 1534   43.0%   43.1%   47.1%  ok
+ab-abl-qlora-bird-noprune-repair                                1534   45.9%   46.1%   50.1%  ok
+ab-abl-base-bird-values                                          500   34.8%   35.0%   39.2%  ok
+ab-abl-qlora-bird-values                                         500   32.0%   32.6%   35.8%  ok
+DONE

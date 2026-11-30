@@ -1,0 +1,104 @@
+  [ok] ab-abl-base-spider-alone: recomputed EX 74.85% vs metrics.json 74.76%
+np-v3-qlora-alone vs ab-abl-base-spider-alone
+  A=np-v3-qlora-alone
+  B=ab-abl-base-spider-alone
+  EX A 76.0%  B 74.9%   A-B +1.2 pts (95% CI -0.8 to +3.2), n=1034
+  only A right 62, only B right 50, both 724, neither 198
+  exact McNemar p = 0.2986 (not significant)
+
+  [ok] ab-abl-base-spider-repair: recomputed EX 76.21% vs metrics.json 76.11%
+ab-abl-qlora-spider-repair vs ab-abl-base-spider-repair
+  A=ab-abl-qlora-spider-repair
+  B=ab-abl-base-spider-repair
+  EX A 77.7%  B 76.2%   A-B +1.5 pts (95% CI -0.5 to +3.4), n=1034
+  only A right 61, only B right 46, both 742, neither 185
+  exact McNemar p = 0.1756 (not significant)
+
+  [ok] ab-abl-base-spider-vote: recomputed EX 76.60% vs metrics.json 76.79%
+ab-abl-qlora-spider-vote vs ab-abl-base-spider-vote
+  A=ab-abl-qlora-spider-vote
+  B=ab-abl-base-spider-vote
+  EX A 77.2%  B 76.6%   A-B +0.6 pts (95% CI -1.3 to +2.5), n=1034
+  only A right 53, only B right 47, both 745, neither 189
+  exact McNemar p = 0.6173 (not significant)
+
+  [ok] ab-abl-base-spider-noprune: recomputed EX 76.98% vs metrics.json 76.98%
+ab-abl-qlora-spider-noprune vs ab-abl-base-spider-noprune
+  A=ab-abl-qlora-spider-noprune
+  B=ab-abl-base-spider-noprune
+  EX A 77.9%  B 77.0%   A-B +0.9 pts (95% CI -1.1 to +2.8), n=1034
+  only A right 57, only B right 48, both 748, neither 181
+  exact McNemar p = 0.4351 (not significant)
+
+ab-abl-base-spider-vote vs ab-abl-base-spider-alone
+  A=ab-abl-base-spider-vote
+  B=ab-abl-base-spider-alone
+  EX A 76.6%  B 74.9%   A-B +1.7 pts (95% CI +0.7 to +2.7), n=1034
+  only A right 23, only B right 5, both 769, neither 237
+  exact McNemar p = 0.0009 (significant at 0.05)
+
+ab-abl-base-spider-repair vs ab-abl-base-spider-alone
+  A=ab-abl-base-spider-repair
+  B=ab-abl-base-spider-alone
+  EX A 76.2%  B 74.9%   A-B +1.4 pts (95% CI +0.6 to +2.1), n=1034
+  only A right 15, only B right 1, both 773, neither 245
+  exact McNemar p = 0.0005 (significant at 0.05)
+
+pipeline-spider-Qwen_Qwen2.5-Coder-7B-Instruct vs ab-abl-base-spider-alone
+  A=pipeline-spider-Qwen_Qwen2.5-Coder-7B-Instruct
+  B=ab-abl-base-spider-alone
+  EX A 76.1%  B 74.9%   A-B +1.3 pts (95% CI +0.3 to +2.2), n=1034
+  only A right 20, only B right 7, both 767, neither 240
+  exact McNemar p = 0.0192 (significant at 0.05)
+
+pipeline-spider-Qwen_Qwen2.5-Coder-7B-Instruct vs ab-abl-base-spider-vote
+  A=pipeline-spider-Qwen_Qwen2.5-Coder-7B-Instruct
+  B=ab-abl-base-spider-vote
+  EX A 76.1%  B 76.6%   A-B -0.5 pts (95% CI -1.6 to +0.6), n=1034
+  only A right 14, only B right 19, both 773, neither 228
+  exact McNemar p = 0.4869 (not significant)
+
+ab-abl-base-spider-noprune vs pipeline-spider-Qwen_Qwen2.5-Coder-7B-Instruct
+  A=ab-abl-base-spider-noprune
+  B=pipeline-spider-Qwen_Qwen2.5-Coder-7B-Instruct
+  EX A 77.0%  B 76.1%   A-B +0.9 pts (95% CI -0.3 to +2.1), n=1034
+  only A right 24, only B right 15, both 772, neither 223
+  exact McNemar p = 0.1996 (not significant)
+
+  [MISMATCH] ab-abl-base-bird-noprune: recomputed EX 49.35% vs metrics.json 48.37%
+ab-abl-base-bird-noprune vs pipeline-bird-Qwen_Qwen2.5-Coder-7B-Instruct
+  A=ab-abl-base-bird-noprune
+  B=pipeline-bird-Qwen_Qwen2.5-Coder-7B-Instruct
+  EX A 49.3%  B 40.4%   A-B +9.0 pts (95% CI +7.0 to +11.0), n=1534
+  only A right 203, only B right 65, both 554, neither 712
+  exact McNemar p = 0.0000 (significant at 0.05)
+
+ab-abl-qlora-bird-noprune vs ab-abl-base-bird-noprune
+  A=ab-abl-qlora-bird-noprune
+  B=ab-abl-base-bird-noprune
+  EX A 47.5%  B 49.3%   A-B -1.8 pts (95% CI -3.7 to +0.0), n=1534
+  only A right 93, only B right 121, both 636, neither 684
+  exact McNemar p = 0.0647 (not significant)
+
+ab-abl-base-bird-noprune vs llm-bird-Qwen_Qwen2.5-Coder-7B-Instruct
+  A=ab-abl-base-bird-noprune
+  B=llm-bird-Qwen_Qwen2.5-Coder-7B-Instruct
+  EX A 49.3%  B 46.5%   A-B +2.9 pts (95% CI +1.8 to +3.9), n=1534
+  only A right 58, only B right 14, both 699, neither 763
+  exact McNemar p = 0.0000 (significant at 0.05)
+
+  [MISMATCH] ab-abl-base-bird-alone: recomputed EX 36.96% vs metrics.json 36.31%
+ab-abl-base-bird-alone vs llm-bird-Qwen_Qwen2.5-Coder-7B-Instruct
+  A=ab-abl-base-bird-alone
+  B=llm-bird-Qwen_Qwen2.5-Coder-7B-Instruct
+  EX A 37.0%  B 46.5%   A-B -9.5 pts (95% CI -11.5 to -7.5), n=1534
+  only A right 55, only B right 201, both 512, neither 766
+  exact McNemar p = 0.0000 (significant at 0.05)
+
+run                                                                n  strict    perm     set  check
+ab-abl-base-spider-alone                                        1034   74.9%   77.8%   76.4%  ok
+ab-abl-base-spider-vote                                         1034   76.6%   79.3%   78.1%  ok
+ab-abl-base-spider-repair                                       1034   76.2%   79.2%   77.9%  ok
+ab-abl-base-spider-noprune                                      1034   77.0%   79.9%   78.4%  ok
+run                                                                n  strict    perm     set  check
+ab-abl-base-bird-alone                                          1534   37.0%   37.1%   40.8%  strict differs from metrics.json (36.3%)

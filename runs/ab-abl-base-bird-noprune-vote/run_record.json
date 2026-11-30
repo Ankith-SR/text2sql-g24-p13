@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-11-29 16:34:12",
+  "git_sha": "00c88d4",
+  "python": "3.11.18",
+  "machine": "sg024",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "config": {
+    "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "backend": "vllm",
+    "dataset": "bird",
+    "split": "dev",
+    "shots": 0,
+    "prune": false,
+    "values": false,
+    "n_candidates": 5,
+    "max_repairs": 0,
+    "temperature": 0.7,
+    "system": "pipeline",
+    "limit": 1534
+  },
+  "metrics": {
+    "n": 1534,
+    "execution_accuracy": 0.485006518904824,
+    "validity_rate": 0.9302477183833116,
+    "ex_by_difficulty": {
+      "simple": 0.5740540540540541,
+      "moderate": 0.3620689655172414,
+      "challenging": 0.3103448275862069
+    },
+    "ves": 0.5245637805433031,
+    "n_by_difficulty": {
+      "simple": 925,
+      "moderate": 464,
+      "challenging": 145
+    },
+    "avg_latency_s": 2.4224353476811196,
+    "avg_model_calls": 2.0,
+    "n_errors": 0,
+    "logprob_coverage": 1.0,
+    "decided_by": {
+      "unique": 1272,
+      "all_failed": 106,
+      "all_empty": 98,
+      "confidence": 53,
+      "non_empty": 5
+    },
+    "repairs_used": {
+      "0": 1534
+    }
+  }
+}

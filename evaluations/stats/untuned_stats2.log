@@ -1,0 +1,15 @@
+ab-abl-base-bird-alone vs llm-bird-Qwen_Qwen2.5-Coder-7B-Instruct
+  A=ab-abl-base-bird-alone
+  B=llm-bird-Qwen_Qwen2.5-Coder-7B-Instruct
+  EX A 37.0%  B 46.5%   A-B -9.5 pts (95% CI -11.5 to -7.5), n=1534
+  only A right 55, only B right 201, both 512, neither 766
+  exact McNemar p = 0.0000 (significant at 0.05)
+
+run                                                                n  strict    perm     set  check
+ab-abl-base-spider-alone                                        1034   74.9%   77.8%   76.4%  ok
+ab-abl-base-spider-vote                                         1034   76.6%   79.3%   78.1%  ok
+ab-abl-base-spider-repair                                       1034   76.2%   79.2%   77.9%  ok
+ab-abl-base-spider-noprune                                      1034   77.0%   79.9%   78.4%  ok
+run                                                                n  strict    perm     set  check
+ab-abl-base-bird-alone                                          1534   37.0%   37.1%   40.8%  strict differs from metrics.json (36.3%)
+ab-abl-base-bird-noprune                                        1534   49.3%   49.5%   53.5%  strict differs from metrics.json (48.4%)
