@@ -84,7 +84,7 @@ def test_qlora_training_prompt_matches_inference(tmp_path):
     (tmp_path / "train_spider.json").write_text(json.dumps(
         [{"db_id": "uni", "question": "How many students?", "query": "SELECT count(*) FROM student"}]))
     cfg = {"data": {"spider_root": str(tmp_path), "bird_root": None, "prune": False}}
-    row = build_sft_rows(cfg, None, 0)[0]["messages"]
+    row = build_sft_rows(cfg, None, 0)[0]["prompt"]
     sch = load_schemas(tmp_path / "tables.json")["uni"]
     assert row[0]["content"] == SYSTEM
     assert row[1]["content"] == build_prompt(sch.to_prompt(), "How many students?")
